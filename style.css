@@ -1,0 +1,110 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* ensures vertical centering */
+}
+
+#container {
+  background-color: #2b2d42;
+  width: 500px;
+  height: 400px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center; /* center children horizontally */
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: red;
+  font-weight: bolder;
+  font-size: 3rem;
+  margin-top: 30px;
+}
+
+#count-el {
+  text-align: center;
+  color: white;
+  font-size: 2rem;
+  margin: 20px 0;
+}
+
+#increment-btn,
+#save-btn {
+  background-color: #708d81;
+  height: 35px;
+  width: 100px;
+  color: black;
+  border-radius: 4px;
+  border: 3px solid white;
+  margin: 10px; /* equal spacing */
+  cursor: pointer;
+}
+
+#save-btn {
+  background-color: #f4d58d;
+  width: 80px;
+}
+
+#save-el {
+  color: #edf2f4;
+  margin-top: 40px;
+  font-size: 2rem;
+  text-align: center;
+}
+
+
+/* Base styles (already defined) */
+
+/* Tablet screens */
+@media (max-width: 768px) {
+  #container {
+    width: 90%;
+    height: auto;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+  #count-el {
+    font-size: 1.5rem;
+  }
+  #increment-btn,
+  #save-btn {
+    width: 80px;
+    height: 30px;
+    font-size: 0.9rem;
+  }
+  #save-el {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #container {
+    width: 100%;
+    padding: 15px;
+  }
+  h1 {
+    font-size: 1.6rem;
+  }
+  #count-el {
+    font-size: 1.2rem;
+  }
+  #increment-btn,
+  #save-btn {
+    width: 70px;
+    height: 28px;
+    font-size: 0.8rem;
+  }
+  #increment-btn{
+    width: 90px;
+    height: 28px;
+    font-size: 0.8rem;
+  }
+  #save-el {
+    font-size: 1.2rem;
+  }
+}
